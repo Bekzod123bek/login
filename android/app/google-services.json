@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "558187111492",
+    "project_id": "login-447bb",
+    "storage_bucket": "login-447bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558187111492:android:5b98e5b23b959411af4811",
+        "android_client_info": {
+          "package_name": "com.beki.next"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKjQJ50Ap0hj_MTDEtSGZmpE5Cuyoffug"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

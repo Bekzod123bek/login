@@ -7,27 +7,18 @@ import 'package:next/features/auth/screens/splash_screen.dart';
 import 'features/auth/cubit/auth_cubit.dart';
 import 'firebase_options.dart';
 
-void main() async{
+void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+
+  runApp(
+    MultiBlocProvider(
+      providers: [BlocProvider(create: (context) => AuthCubit())],
+
+      child: const MyApp(),
+    ),
   );
-
-
-  runApp(MultiBlocProvider(
-    providers: [
-      BlocProvider(
-        create: (context) => AuthCubit(),
-      ),
-    ],
-
-    child: const MyApp(),
-
-  ),
-
-  );
-
 }
 
 class MyApp extends StatelessWidget {
@@ -38,11 +29,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Flutter Demo',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home:SignUpScreen(),
+      theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
+      home: SplashScreen(),
     );
   }
 }
